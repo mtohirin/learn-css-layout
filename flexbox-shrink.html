@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Grow</title>
+    <style>
+        .contener{
+            /* menyusun dan merapikan element */
+            display: flex;
+            /* menentukan arah susunan item : row : kiri ke kanan */
+            flex-direction: row;
+        }
+        .content{
+            background-color: aqua;
+            padding: 10px;
+            margin: 10px;
+            border: solid 1px blue;
+        }
+       .content1{
+        /* semakin besar angka semakin menyusut : flex-shrink : penyusutan */
+        flex-shrink: 1;
+       }
+       .content2{
+        flex-shrink: 2;
+       }
+       .content3{
+        flex-shrink: 1;
+       }
+    </style>
+</head>
+<body>
+    <div class="contener">
+        <div class="content content1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore eius ipsa optio earum. Eum tempora consequuntur cumque, nulla sint suscipit velit nihil voluptatibus eveniet quam autem blanditiis vitae, ut amet.</div>
+         <div class="content content2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore eius ipsa optio earum. Eum tempora consequuntur cumque, nulla sint suscipit velit nihil voluptatibus eveniet quam autem blanditiis vitae, ut amet.</div>
+          <div class="content content3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore eius ipsa optio earum. Eum tempora consequuntur cumque, nulla sint suscipit velit nihil voluptatibus eveniet quam autem blanditiis vitae, ut amet.</div>
+    </div>
+</body>
+</html>

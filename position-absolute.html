@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Absolute</title>
+    <style>
+       .content{
+    background-color: aqua; 
+    /* warna latar elemen */
+
+    width: 200px;
+    height: 200px;
+    /* ukuran elemen */
+
+    display: inline-block;
+    /* elemen bisa berjajar ke samping dan tetap punya ukuran */
+}
+
+.content2{
+    background-color: bisque; 
+    /* warna khusus untuk content2 */
+
+    position: absolute;
+    /* position: absolute
+       elemen dikeluarkan dari alur layout normal
+       posisinya ditentukan berdasarkan:
+       - parent terdekat yang punya position (relative/absolute/fixed)
+       - jika tidak ada, maka berdasarkan body (viewport) */
+
+    top: 20px;
+    /* jarak 20px dari atas acuan */
+
+    left: 20px;
+    /* jarak 20px dari kiri acuan */
+    z-index: -1;
+/* Mengatur urutan tumpukan (lapisan) elemen secara vertikal (depan–belakang)
+   -1 = elemen berada di belakang elemen lain yang z-index-nya 0 atau lebih besar */
+
+}
+
+    </style>
+</head>
+<body>
+    <div class="content content1">
+        <h1>content1</h1>
+    </div>
+        <div class="content content2">
+        <h1>content2</h1>
+    </div>
+        <div class="content content3">
+        <h1>content3</h1>
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo tempore, laborum ut eum atque asperiores error inventore ratione dicta harum sequi suscipit dolore cum consequatur saepe non totam, voluptatem nisi.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto possimus a repellendus, quod incidunt illum voluptatem harum, asperiores cumque nisi id tenetur quas. In, fugiat accusantium tempore hic eius voluptas.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloribus, ipsa. Aliquam ullam fugit nesciunt id tempore voluptatem perspiciatis, magnam ipsam culpa nobis voluptate cumque distinctio cupiditate inventore minima eos itaque.</p>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cum sint sapiente deleniti suscipit consectetur ut illum minima officia neque accusantium culpa alias placeat voluptate, reprehenderit aliquam debitis! Nesciunt, sed reprehenderit?</p>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam reiciendis, repellat fuga consectetur itaque sunt in provident maiores similique aliquid facere eaque dolorem nam! At soluta quidem aut ducimus modi.</p>
+</body>
+</html>

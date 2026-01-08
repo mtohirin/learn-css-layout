@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid line</title>
+    <style>
+        .container{
+    display: grid; 
+    /* mengaktifkan sistem layout grid 2 dimensi (baris & kolom) */
+
+    grid-template-columns: 
+        [cline1] 100px   /* garis kolom 1 → lebar tetap 100px */
+        [cline2] auto    /* garis kolom 2 → menyesuaikan sisa ruang */
+        [cline3] 100px   /* garis kolom 3 → lebar tetap 100px */
+        [cline4];        /* garis akhir kolom 4 */
+
+    grid-template-rows: 
+        [rline1] 50px    /* baris 1 tinggi tetap 50px */
+        [rline2] auto    /* baris 2 tinggi menyesuaikan konten */
+        [rline3] 100px   /* baris 3 tinggi tetap 100px */
+        [rline4];        /* garis akhir baris 4 */
+}
+
+.header{
+    background-color: aqua; /* warna header */
+    grid-column-start: cline1; /* header mulai dari garis kolom 1 */
+    grid-column-end: cline4;   /* header sampai garis kolom 4 (mencakup semua kolom) */
+    grid-row-start: rline1;    /* header mulai dari garis baris 1 */
+    grid-row-end: rline2;      /* header berakhir di garis baris 2 */
+}
+
+.footer{
+    background-color: aqua;     /* warna footer */
+    grid-column-start: cline1;  /* footer mulai dari garis kolom 1 */
+    grid-column-end: cline4;    /* footer sampai garis kolom 4 (mencakup semua kolom) */
+    grid-row-start: rline3;     /* footer mulai dari garis baris 3 */
+    grid-row-end: rline4;       /* footer berakhir di garis baris 4 */
+}
+
+.content{
+    background-color: bisque;   /* warna konten utama */
+    grid-column-start: cline2;  /* konten mulai dari kolom 2 */
+    grid-column-end: cline3;    /* konten berakhir di kolom 3 */
+    grid-row-start: rline2;     /* konten mulai dari baris 2 */
+    grid-row-end: rline3;       /* konten berakhir di baris 3 */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            Selamat Datang di web Mtohirin
+        </div>
+        <div class="content">
+            <h1>Mtohirin</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero, officia reprehenderit? Officia quia quas atque ipsa, quam possimus facere quod recusandae doloribus at, dicta ad voluptas repellendus laboriosam tempore aperiam!</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero, officia reprehenderit? Officia quia quas atque ipsa, quam possimus facere quod recusandae doloribus at, dicta ad voluptas repellendus laboriosam tempore aperiam!</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero, officia reprehenderit? Officia quia quas atque ipsa, quam possimus facere quod recusandae doloribus at, dicta ad voluptas repellendus laboriosam tempore aperiam!</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero, officia reprehenderit? Officia quia quas atque ipsa, quam possimus facere quod recusandae doloribus at, dicta ad voluptas repellendus laboriosam tempore aperiam!</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero, officia reprehenderit? Officia quia quas atque ipsa, quam possimus facere quod recusandae doloribus at, dicta ad voluptas repellendus laboriosam tempore aperiam!</p>
+        </div>
+        <div class="footer">
+            Develop with love by Mtohirin
+        </div>
+    </div>
+</body>
+</html>

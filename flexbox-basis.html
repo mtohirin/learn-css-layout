@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Grow</title>
+    <style>
+       .container{
+    /* Flex container: menyusun dan merapikan element */
+    display: flex;
+    /* Mengaktifkan Flexbox → semua .content menjadi flex items */
+
+    /* menentukan arah susunan item */
+    flex-direction: row;
+    /* default: kiri → kanan (main axis horizontal) */
+}
+
+.content{
+    background-color: aqua;
+    /* warna latar item */
+
+    padding: 10px;
+    /* jarak isi dari tepi elemen */
+
+    margin: 10px;
+    /* jarak antar item */
+
+    border: solid 1px blue;
+    /* garis tepi */
+}
+
+.content1{
+    /* flex-shrink: penyusutan item jika space tidak cukup */
+    /* semakin besar angka → item bisa menyusut lebih banyak */
+    flex-shrink: 0;
+    /* item tidak boleh menyusut sama sekali, tetap ukuran flex-basis */
+
+    /* flex-basis: ukuran awal item sebelum di bagi space */
+    flex-basis: 300px;
+    /* item1 dimulai dengan lebar 300px sebelum flex grow/shrink diterapkan */
+}
+
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content content1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore eius ipsa optio earum. Eum tempora consequuntur cumque, nulla sint suscipit velit nihil voluptatibus eveniet quam autem blanditiis vitae, ut amet.</div>
+         <div class="content content2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore eius ipsa optio earum. Eum tempora consequuntur cumque, nulla sint suscipit velit nihil voluptatibus eveniet quam autem blanditiis vitae, ut amet.</div>
+          <div class="content content3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore eius ipsa optio earum. Eum tempora consequuntur cumque, nulla sint suscipit velit nihil voluptatibus eveniet quam autem blanditiis vitae, ut amet.</div>
+    </div>
+</body>
+</html>

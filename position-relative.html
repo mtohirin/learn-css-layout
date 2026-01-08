@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+       .content{
+    background-color: aqua; 
+    /* warna latar elemen */
+
+    width: 200px;
+    height: 200px;
+    /* ukuran elemen */
+
+    display: inline-block;
+    /* membuat div berjajar ke samping seperti inline
+       tapi tetap bisa diatur width & height */
+}
+
+.content2{
+    background-color: bisque; 
+    /* warna khusus untuk content2 */
+
+    position: relative;
+    /* posisi elemen relatif terhadap posisi aslinya */
+
+    top: 20px;
+    /* menggeser elemen 20px ke bawah dari posisi semula */
+
+    left: 20px;
+    /* menggeser elemen 20px ke kanan dari posisi semula */
+}
+
+    </style>
+</head>
+<body>
+    <div class="content content1">
+        <h1>content1</h1>
+    </div>
+        <div class="content content2">
+        <h1>content2</h1>
+    </div>
+        <div class="content content3">
+        <h1>content3</h1>
+    </div>
+</body>
+</html>

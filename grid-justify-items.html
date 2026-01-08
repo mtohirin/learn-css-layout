@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Justify Content</title>
+    <style>
+       .container{
+    background-color: aqua; /* warna latar container grid */
+    height: 500px;           /* tinggi container grid */
+    display: grid;           /* mengaktifkan grid 2 dimensi */
+    
+    grid-template-columns: 100px 100px 100px; /* 3 kolom, masing-masing 100px */
+    grid-template-rows: 100px 100px 100px;    /* 3 baris, masing-masing 100px */
+    justify-items: center; /* setiap item di tengah horizontal dalam cell */
+}
+
+.content{
+    background-color: bisque;  /* warna setiap grid item */
+    border: 1px solid black;   /* border supaya terlihat batas item */
+    padding: 10px;              /* jarak isi di dalam item */
+    text-align: center;         /* teks di tengah */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">1</div>
+        <div class="content">2</div>
+        <div class="content">3</div>
+        <div class="content">4</div>
+        <div class="content">5</div>
+        <div class="content">6</div>
+        <div class="content">7</div>
+        <div class="content">8</div>
+        <div class="content">9</div>
+    </div>
+</body>
+</html>

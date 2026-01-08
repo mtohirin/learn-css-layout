@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Align Items</title>
+    <style>
+       .container{
+    display: flex;
+    /* mengaktifkan Flexbox → semua .content menjadi flex items */
+
+    background-color: yellow;
+    /* warna latar container */
+
+    flex-wrap: wrap;
+    /* jika item terlalu banyak untuk 1 baris → pindah ke baris baru */
+
+    column-gap: 10px;
+    /* jarak horizontal antar item (baris tetap sejajar) */
+
+    row-gap: 10px;
+    /* jarak vertikal antar baris */
+
+    padding: 10px;
+    /* jarak antara tepi container dengan item */
+}
+
+.content{
+    background-color: aqua;
+    /* warna latar item */
+
+    border: 2px solid blue;
+    /* garis tepi item */
+
+    padding: 10px;
+    /* jarak isi konten dari tepi item */
+
+    width: 200px;
+    /* lebar tetap setiap item */
+
+    height: auto;
+    /* tinggi mengikuti isi */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <h1>Content 1</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+         <div class="content">
+            <h1>Content 2</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+         <div class="content">
+            <h1>Content 3</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+        <div class="content">
+            <h1>Content 4</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+         <div class="content">
+            <h1>Content 4</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+    </div>
+</body>
+</html>

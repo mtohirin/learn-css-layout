@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Justify Content</title>
+    <style>
+     .contener{
+    display: flex;
+    /* mengaktifkan Flexbox → semua .content menjadi flex items */
+
+    height: 500px;
+    /* tinggi container */
+
+    background-color: yellow;
+    /* warna latar container */
+
+    /* mengatur posisi item dalam container (main axis / horizontal) */
+    /* nilai-nilai justify-content:
+       - flex-start     : item menempel ke kiri container
+       - flex-end       : item menempel ke kanan container
+       - center         : item rata tengah horizontal
+       - space-between  : item pertama & terakhir di pinggir, sisanya dibagi rata
+       - space-around   : jarak antar item sama, pinggir lebih kecil
+       - space-evenly   : semua jarak (pinggir & antar item) sama rata */
+    justify-content: space-between;
+    /* item berjajar horizontal, ruang di antara item dibagi rata */
+}
+
+.content{
+    background-color: aqua;
+    /* warna latar item */
+
+    border: 2px solid blue;
+    /* garis tepi item */
+
+    padding: 10px;
+    /* jarak isi konten dari tepi item */
+
+    margin: 10px;
+    /* jarak antar item (tetap ada meski justify-content ada) */
+
+    width: 200px;
+    /* lebar tetap item */
+
+    height: auto;
+    /* tinggi menyesuaikan isi */
+}
+
+    </style>
+</head>
+<body>
+    <div class="contener">
+        <div class="content">
+            <h1>Content 1</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+         <div class="content">
+            <h1>Content 2</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+         <div class="content">
+            <h1>Content 3</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita eius praesentium fugit consequatur obcaecati velit temporibus tempora ea voluptate, dolorum culpa deleniti architecto natus et. Facere unde sit similique praesentium!</p>
+        </div>
+    </div>
+</body>
+</html>

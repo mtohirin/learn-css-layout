@@ -1,0 +1,19 @@
+.container{
+    display: grid; 
+    /* mengaktifkan CSS Grid pada container */
+
+    grid-template-columns: repeat(4, 1fr); 
+    /* membuat 4 kolom
+       repeat(4, 1fr) = 4 kolom dengan lebar sama rata */
+
+    column-gap: 10px; 
+    /* jarak horizontal antar kolom */
+
+    row-gap: 10px; 
+    /* jarak vertikal antar baris */
+}
+
+.content{
+    background-color: aqua; 
+    /* warna latar setiap item grid */
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraction</title>
+    <style>
+       .container{
+    display: grid;
+    /* mengaktifkan sistem layout grid (baris & kolom) */
+
+    grid-template-columns: 200px repeat(4, 1fr);
+    /* mengatur kolom grid
+       kolom 1 = 200px (sidebar, lebar tetap)
+       kolom 2–5 = repeat(4, 1fr) → 4 kolom konten dengan lebar sama rata */
+
+    column-gap: 10px;
+    /* jarak horizontal antar kolom grid */
+}
+
+.sidebar{
+    background-color: pink;
+    /* area sidebar (biasanya menu / navigasi) */
+}
+
+.content{
+    background-color: aqua;
+    /* area konten utama */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1>Sidebar</h1>
+        </div>
+        <div class="content">Content</div>
+        <div class="content">Content</div>
+        <div class="content">Content</div>
+        <div class="content">Content</div>
+    </div>
+</body>
+</html>

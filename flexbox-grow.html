@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Grow</title>
+    <style>
+       .container{
+    /* Flex container: menyusun dan merapikan element */
+    display: flex;
+    /* mengaktifkan Flexbox → semua .content menjadi flex items */
+
+    /* menentukan arah susunan item */
+    flex-direction: row;
+    /* susunan default: kiri → kanan (main axis horizontal) */
+}
+
+.content{
+    background-color: aqua;
+    /* warna latar item */
+
+    padding: 10px;
+    /* jarak isi konten dari tepi item */
+
+    margin: 10px;
+    /* jarak antar item */
+
+    border: solid 1px blue;
+    /* garis tepi item */
+}
+
+.small{
+    /* menentukan seberapa besar item berkembang (flex-grow) */
+    flex-grow: 1;
+    /* item ini akan mengambil 1 bagian ruang tersisa dari container */
+}
+
+.large{
+    flex-grow: 2;
+    /* item ini akan mengambil 2 bagian ruang tersisa dari container
+       → dua kali lebih besar dibanding .small */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content small">A</div>
+        <div class="content large">B</div>
+        <div class="content small">C</div>
+        <div class="content large">D</div>
+        <div class="content small">E</div>
+    </div>
+</body>
+</html>

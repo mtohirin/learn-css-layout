@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+       .contener{
+    /* Flex container: menyusun dan merapikan item */
+    display: flex;
+    /* mengaktifkan Flexbox → semua .content menjadi flex items */
+
+    /* menentukan arah susunan item (main axis) */
+    /* nilai-nilai flex-direction:
+       - row          : kiri → kanan (default)
+       - row-reverse  : kanan → kiri
+       - column       : atas → bawah
+       - column-reverse : bawah → atas */
+    flex-direction: row;
+
+    /* memungkinkan item berpindah ke baris baru jika terlalu banyak */
+    /* nilai-nilai flex-wrap:
+       - nowrap       : default, semua item di satu baris
+       - wrap         : pindah ke baris baru jika penuh
+       - wrap-reverse : pindah ke baris baru, urutan baris terbalik */
+    flex-wrap: wrap;
+}
+
+.content{
+    width: 200px;
+    /* lebar tetap setiap item */
+
+    background-color: aqua;
+    /* warna latar item */
+
+    border: 2px solid blue;
+    /* garis tepi item */
+
+    margin: 10px;
+    /* jarak antar item */
+
+    padding: 10px;
+    /* jarak isi konten dari tepi item */
+}
+
+        
+    </style>
+</head>
+<body>
+    <div class="contener">
+        <div class="content" style="order: 3;"> <!--order : untuk menentukan urutan konten (flex item)-->
+            <h1>Ini Konten 1</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis laboriosam unde, reprehenderit iure culpa dolores! Esse voluptate ipsam neque consectetur assumenda quibusdam? Non sit cumque ea quod aperiam voluptate nesciunt?</p>
+        </div>
+         <div class="content" style="order: 2;">
+            <h1>Ini Konten 2</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis laboriosam unde, reprehenderit iure culpa dolores! Esse voluptate ipsam neque consectetur assumenda quibusdam? Non sit cumque ea quod aperiam voluptate nesciunt?</p>
+        </div>
+         <div class="content" style="order: 1;">
+            <h1>Ini Konten 3</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis laboriosam unde, reprehenderit iure culpa dolores! Esse voluptate ipsam neque consectetur assumenda quibusdam? Non sit cumque ea quod aperiam voluptate nesciunt?</p>
+        </div>
+    </div>
+</body>
+</html>

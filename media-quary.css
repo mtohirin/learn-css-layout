@@ -1,0 +1,21 @@
+@media all{
+    /* media all
+       aturan CSS ini berlaku untuk SEMUA jenis media
+       (screen, print, dll) */
+
+    .container {
+         display: grid;
+         /* mengaktifkan layout grid */
+
+         column-gap: 10px;
+         /* jarak horizontal antar kolom grid */
+
+         row-gap: 10px;
+         /* jarak vertikal antar baris grid */
+    }
+
+    .content{
+        background-color: aqua;
+        /* warna dasar untuk item konten */
+    }
+}

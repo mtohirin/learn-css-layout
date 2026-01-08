@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subgrid</title>
+    <style>
+       .container{
+    display: grid; 
+    /* mengaktifkan grid 2 dimensi */
+
+    grid-template-columns: 100px 100px 100px 100px 100px; 
+    /* 5 kolom masing-masing 100px */
+
+    grid-template-rows: 100px 100px 100px 100px 100px;    
+    /* 5 baris masing-masing 100px */
+
+    background-color: aqua; 
+    width: 500px;
+    height: 500px;
+}
+
+.content1{
+    grid-column: 2 / 5; 
+    /* item ini mulai dari kolom 2 sampai kolom 4 (kolom 5 tidak termasuk) */
+
+    grid-row: 2 / 5;     
+    /* item ini mulai dari baris 2 sampai baris 4 (baris 5 tidak termasuk) */
+
+    background-color: bisque; 
+
+    display: grid; 
+    /* mengaktifkan grid di dalam content1 → ini jadi child grid */
+
+    grid-template-columns: subgrid; 
+    /* mewarisi jumlah & ukuran kolom dari parent (.container) */
+    
+    grid-template-rows: subgrid;    
+    /* mewarisi jumlah & ukuran baris dari parent (.container) */
+}
+
+.inner{
+    background-color: blueviolet; 
+    margin: 5px; 
+    /* jarak antar item di dalam subgrid */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content1">
+            <div class="inner">1</div>
+            <div class="inner">2</div>
+            <div class="inner">3</div>
+            <div class="inner">4</div>
+            <div class="inner">5</div>
+            <div class="inner">6</div>
+            <div class="inner">7</div>
+            <div class="inner">8</div>
+            <div class="inner">9</div>
+        </div>
+    </div>
+</body>
+</html>

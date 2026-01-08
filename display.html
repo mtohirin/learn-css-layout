@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display</title>
+    <style>
+     .content{
+    /* Penjelasan display:
+       - display: inline       → elemen hanya sebesar isi kontennya, 
+                                 tidak bisa diatur width & height
+       - display: block        → elemen mengambil lebar penuh (dari kiri ke kanan),
+                                 bisa diatur width & height
+       - display: inline-block → elemen seperti inline (dapat berjajar),
+                                 tapi tetap bisa diatur width & height */
+
+    background-color: aquamarine; 
+    /* warna latar elemen */
+
+    display: inline-block; 
+    /* elemen bisa berjajar ke samping seperti inline
+       tapi tetap bisa diatur width & height */
+
+    width: 200px; 
+    /* lebar elemen */
+
+    padding: 10px; 
+    /* jarak isi elemen dari tepi elemen */
+
+    margin: 10px; 
+    /* jarak antar elemen dengan elemen lain */
+}
+
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>Ini Konten 1</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad rem, tenetur velit magnam dolorum temporibus qui quaerat eum possimus alias. Alias perferendis quae ut ullam impedit est commodi culpa laudantium.</p>
+    </div>
+    <div class="content">
+        <h1>Ini Konten 2</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad rem, tenetur velit magnam dolorum temporibus qui quaerat eum possimus alias. Alias perferendis quae ut ullam impedit est commodi culpa laudantium.</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MenuBar</title>
+    <style>
+        .menubar{
+    display: inline-block;
+    /* membuat menubar hanya selebar isinya
+       sekaligus menjadi pembungkus menu & dropdown */
+}
+
+.menu{
+    background-color: aqua;
+    color: black;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    /* tampilan tombol menu utama
+       cursor: pointer → menandakan bisa diklik */
+}
+
+.menulist{
+    display: none;
+    /* dropdown disembunyikan secara default */
+
+    position: absolute;
+    /* posisi dropdown lepas dari alur normal
+       supaya bisa melayang di atas konten */
+
+    background-color: aqua;
+
+    z-index: 1;
+    /* memastikan dropdown tampil di atas elemen lain */
+}
+
+.menulist a{
+    color: black;
+    text-decoration: none;
+    display: block;
+    /* setiap link jadi satu baris penuh */
+
+    padding: 10px;
+    /* memberi jarak agar link mudah diklik */
+}
+
+.menulist a:hover{
+    background-color: bisque;
+    /* efek hover saat mouse di atas item menu */
+}
+
+.menubar:hover .menu{
+    background-color: bisque;
+    /* warna tombol berubah saat menubar di-hover */
+}
+
+.menubar:hover .menulist{
+    display: block;
+    /* saat menubar di-hover,
+       dropdown menu ditampilkan */
+}
+
+    </style>
+</head>
+<body>
+    <div class="menubar">
+        <button class="menu">Media Sosial</button>
+        <div class="menulist">
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+            <a href="#">Instagram</a> 
+            <a href="#">YouTube</a>
+        </div>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis porro eum quidem maxime fugiat delectus eligendi, distinctio magni id architecto eaque inventore aspernatur odio repudiandae ducimus ea laudantium labore nesciunt?</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis porro eum quidem maxime fugiat delectus eligendi, distinctio magni id architecto eaque inventore aspernatur odio repudiandae ducimus ea laudantium labore nesciunt?</p>
+    </div>
+    </div>
+</body>
+</html>
